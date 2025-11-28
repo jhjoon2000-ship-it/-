@@ -1,0 +1,20 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.input-area {
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 5px;
+    margin: 3px;
+}
+
+button {
+    padding: 6px 10px;
+    cursor: pointer;
+}
